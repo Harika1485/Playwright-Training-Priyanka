@@ -1,0 +1,15 @@
+let str = "learning Strings"
+count =0
+for(i=0;i<str.length;i++){
+count++
+}
+console.log(count)
+
+//with out using lenght//
+
+let string = "learning Strings"
+count=0
+for(i=0;string[i];i++){
+    count++
+}
+console.log(count)

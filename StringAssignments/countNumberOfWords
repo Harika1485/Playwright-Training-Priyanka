@@ -1,0 +1,11 @@
+let Input = "I am learning javascript"
+let count=1;
+for(let i=0;i<=Input.length;i++)
+{
+    if (Input[i] === " ")
+    {
+        count++
+    }
+    
+}
+console.log(count)
